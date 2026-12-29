@@ -30,7 +30,7 @@ worker in `edge-router/worker.ts` uses a stricter `0.20`, so it sends more reque
 ## Headline results
 
 - Local handles **71%** of decisions on our own 315 labeled prompts (measured in May 2026 at the hosted service's
-  `0.10` margin). Your share can differ.
+  `0.10` margin). Part of these prompts also trained the router, so your share can differ.
 - `qwen2.5` (local, $0) wins **code · reason · summarize · tool-calling** routes outright (tool-calling 2/2).
 - Calculated savings of **51–70%** vs frontier-only, depending on the frontier model. This is not a customer result.
 
