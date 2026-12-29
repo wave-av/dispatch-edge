@@ -5,13 +5,13 @@ name: governance-enforce
 # violations without failing on legacy debt. Isolated install bypasses any min-release-age policy.
 # The org ruleset `governance-a-block-enforce` requires this job's `enforce` check.
 #
-# VENDORED 2026-08-05 (claude-workstation#1624, E4 T4.9a). This repo was never in that ruleset's
+# VENDORED 2026-08-05. This repo was never in that ruleset's
 # include list, because the list is 112 hand-maintained names and every one of them matches
 # `wave-*`. A naming convention had silently become a security boundary: the repos that publish
 # our npm packages — cli, sdk, adk, mcp-server, workflow-sdk — were the ones running with no
 # A_BLOCK secrets scan at all.
 #
-# HARDENED 2026-08-05 (claude-workstation#1747), before any of the fan-out merged. The copy first
+# HARDENED 2026-08-05, before any of the fan-out merged. The copy first
 # vendored here could report PASS having examined nothing. Five fixes, each marked at its site
 # below. A gate may not return a passing value for input it did not examine.
 #

@@ -1,6 +1,6 @@
 // license-truth — pure license-identity logic for LEGAL-001 (dispatch-edge#39 gate).
 //
-// Vendored from wave-av/claude-workstation governance/lib/license-truth.mjs, which is
+// Vendored from WAVE's internal license checker, which is
 // designed to be shared: "the fleet driver, a repo-local gate and the drill can all
 // share one definition of 'what license is this really'." No IO, no network — every
 // function here takes text it has already been given and returns a verdict.
