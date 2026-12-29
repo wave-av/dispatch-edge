@@ -87,7 +87,7 @@ jobs:
           # `HEAD~1` is the obvious replacement and is ALSO wrong — it scans exactly one commit,
           # so a five-commit push whose base is indeterminate would examine the last one and
           # report a confident pass on the other four. A narrowed scan reported as a full pass is
-          # the same defect in a quieter costume. (This is wave-av/wave-rig's reasoning, already
+          # the same defect in a quieter costume. (Another WAVE repo reasons the same way, already
           # correct on its main; the fan-out copied the broken shape from elsewhere.)
           #
           # A base can also be PRESENT and still unusable: a force-push leaves
