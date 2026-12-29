@@ -8,6 +8,12 @@ All notable changes to this project are documented here. The format is based on
 
 ### Changed
 
+- **The published savings now use today's model prices.** `BENCHMARKS.md` compares Dispatch with
+  GPT-6.2 Sol, Mistral 5 Flash and Claude Haiku 5.5 instead of GPT-4o, Claude Haiku and Mistral
+  Small. It now uses the 71% of requests we measured staying local instead of an estimate of about
+  80%, so the calculated savings are 51–70% instead of 63–79%. Prices, sources and assumptions are
+  next to the table.
+
 - **BREAKING for Go SDK consumers: the minimum Go version is now 1.25** (`sdk/go/go.mod`,
   raised from `1.21`). Go 1.21 reached end-of-life on 2024-08-13; the supported releases are
   1.25 and 1.26. The `go` directive is the minimum Go this published module demands of

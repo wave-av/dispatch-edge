@@ -31,7 +31,7 @@ runs a matmul over bundled weights, and returns a **routing decision**: which ti
 a confidence and margin. Your runtime does the rest — local models on your hardware, frontier only when the
 classifier isn't confident enough.
 
-- **63–79% cost reduction** vs all-frontier on measured hybrid workloads.
+- **51–70% lower cost by calculation** vs all-frontier, when 71% of requests stay local. It is not a customer result; prices and assumptions are in [`BENCHMARKS.md`](./BENCHMARKS.md).
 - **Tool-calling proven** — a free local model (`qwen2.5:3b-instruct`) passes tool-calling, so agent loop-turns run at $0 and escalate only the hard turn.
 - **BYOK / BYO-infra** — your API keys, prompts, and inference stay yours. We return a decision, nothing more.
 
@@ -46,7 +46,7 @@ prompt ──▶ embed @ edge ──▶ classify {route · conf · margin} ─�
 - `edge-router/worker.ts` — the reference Cloudflare Worker: classify, meter, rate-limit, x402, edge-exec.
 - `edge-router/wrangler.example.toml` — bindings (Workers AI, KV) to run your own copy.
 - `threat-model.md` — security posture and what is / isn't logged.
-- `BENCHMARKS.md` — how the 63–79% savings + cost-aware leaderboard are measured (graders, routing, formula).
+- `BENCHMARKS.md` — how the 51–70% savings are calculated and the cost-aware leaderboard is measured (graders, routing, formula).
 
 **What actually touches your prompt — and what doesn't:**
 - The edge **logs zero prompt content** (capped, never persisted — see `threat-model.md`).
