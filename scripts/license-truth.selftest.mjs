@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // license-truth.selftest — drills the detector RED on seeded violations before it is
 // trusted to report on the real repo. A detector that cannot catch a PLANTED bug is
-// not evidence about anything. Mirrors the shape of the org-wide
-// governance/test/license-truth.selftest.mjs in claude-workstation.
+// not evidence about anything. Mirrors the shape of WAVE's
+// internal org-wide selftest.
 //
 // Exit 0 iff every seeded case produced the expected verdict; exit 1 otherwise.
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
